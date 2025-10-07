@@ -21,6 +21,6 @@ Este proyecto es una demostración de los distintos tipos de formularios en HTML
 - CSS3 (incrustado en el `<head>`)
 
 ### Autor
-Creado por [Mauricio Campos]
+Creado por Mauricio Campos
 
 **Licencia:** Uso libre
